@@ -1,0 +1,9 @@
+/* Badge Styles - Bootstrap Override */
+.badge-aktif {
+    background-color: #28a745 !important;
+}
+
+.badge-cuti {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}

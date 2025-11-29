@@ -1,0 +1,16 @@
+/* Login Page - Bootstrap Override */
+body {
+    background: linear-gradient(135deg, #E5F1FF 0%, #F8F9FA 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container {
+    max-width: 400px;
+}
+
+.login-container h1 {
+    color: #007AFF;
+}

@@ -1,0 +1,25 @@
+/* Form Styles - Bootstrap Override */
+body {
+    background-color: #F8F9FA;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.form-container h2 {
+    color: #007AFF;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-control:focus {
+    border-color: #007AFF;
+    box-shadow: 0 0 0 0.2rem rgba(0, 122, 255, 0.25);
+}
+
+.form-select:focus {
+    border-color: #007AFF;
+    box-shadow: 0 0 0 0.2rem rgba(0, 122, 255, 0.25);
+}
